@@ -1,0 +1,11 @@
+{
+  "stage_id": "gold_agg_oee_monthly.csv",
+  "layer": "gold",
+  "parameters": {},
+  "source_objects": [
+    "analytics.agg_oee_monthly.csv"
+  ],
+  "target_object": "manufacturing_catalog.analytics.agg_oee_monthly",
+  "pipeline_type": "DLT",
+  "_note": "This stage is a generic candidate \u2014 it can be parameterised to handle multiple similar sources. Update the parameters dict and run with each source configuration."
+}
