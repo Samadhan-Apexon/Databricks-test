@@ -1,0 +1,11 @@
+{
+  "stage_id": "bronze_raw_plants.csv",
+  "layer": "bronze",
+  "parameters": {},
+  "source_objects": [
+    "raw.raw_plants.csv"
+  ],
+  "target_object": "manufacturing_catalog.raw.raw_plants",
+  "pipeline_type": "DLT",
+  "_note": "This stage is a generic candidate \u2014 it can be parameterised to handle multiple similar sources. Update the parameters dict and run with each source configuration."
+}

@@ -1,0 +1,49 @@
+# Databricks Asset Bundle — Root Configuration
+# Engagement: eng-f2ba51dd
+# Generated: 2026-12-02 by Apexon DMA Pipeline Forge
+
+bundle:
+  name: "dma_pipeline_forge_eng-f2ba51dd_history"
+
+variables:
+  environment:
+    description: "Target environment (dev/staging/prod)"
+    default: "dev"
+  catalog:
+    description: "Unity Catalog name"
+    default: "manufacturing_catalog"
+
+include:
+  - bundles/bronze/bronze_raw_machine_downtime/raw_machine_downtime__bronze.yml
+  - bundles/bronze/bronze_raw_machines/raw_machines__bronze.yml
+  - bundles/bronze/bronze_raw_operators/raw_operators__bronze.yml
+  - bundles/bronze/bronze_raw_plants/raw_plants__bronze.yml
+  - bundles/bronze/bronze_raw_production_runs/raw_production_runs__bronze.yml
+  - bundles/bronze/bronze_raw_quality_inspections/raw_quality_inspections__bronze.yml
+  - bundles/bronze/bronze_raw_work_orders/raw_work_orders__bronze.yml
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-6ac57fee-070b.cloud.databricks.com
+    variables:
+      environment: dev
+  staging:
+    mode: staging
+    workspace:
+      host: https://dbc-6ac57fee-070b.cloud.databricks.com
+    variables:
+      environment: staging
+  prod:
+    mode: production
+    workspace:
+      host: https://dbc-6ac57fee-070b.cloud.databricks.com
+    variables:
+      environment: prod
+
+# Pipeline stages by layer
+# Bronze  (7 stages): bronze_raw_machine_downtime.csv, bronze_raw_machines.csv, bronze_raw_operators.csv, bronze_raw_plants.csv, bronze_raw_production_runs.csv...
+# Silver  (0 stages): 
+# Gold    (0 stages): 

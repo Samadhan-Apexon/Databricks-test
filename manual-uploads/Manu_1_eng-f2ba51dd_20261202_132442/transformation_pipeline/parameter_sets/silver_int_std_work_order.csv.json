@@ -1,0 +1,11 @@
+{
+  "stage_id": "silver_int_std_work_order.csv",
+  "layer": "silver",
+  "parameters": {},
+  "source_objects": [
+    "curated.int_std_work_order.csv"
+  ],
+  "target_object": "manufacturing_catalog.curated.int_std_work_order",
+  "pipeline_type": "DLT",
+  "_note": "This stage is a generic candidate \u2014 it can be parameterised to handle multiple similar sources. Update the parameters dict and run with each source configuration."
+}

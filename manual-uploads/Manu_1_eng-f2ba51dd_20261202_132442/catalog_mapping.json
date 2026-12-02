@@ -1,0 +1,257 @@
+[
+  {
+    "stage_id": "gold_agg_downtime_pareto.csv",
+    "source_mappings": [
+      {
+        "object_name": "analytics.agg_downtime_pareto.csv",
+        "resolved_path": "analytics.agg_downtime_pareto.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.analytics.agg_downtime_pareto",
+      "resolved_path": "manufacturing_catalog.analytics.agg_downtime_pareto",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "gold_agg_oee_monthly.csv",
+    "source_mappings": [
+      {
+        "object_name": "analytics.agg_oee_monthly.csv",
+        "resolved_path": "analytics.agg_oee_monthly.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.analytics.agg_oee_monthly",
+      "resolved_path": "manufacturing_catalog.analytics.agg_oee_monthly",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "gold_agg_plant_shift_monthly.csv",
+    "source_mappings": [
+      {
+        "object_name": "analytics.agg_plant_shift_monthly.csv",
+        "resolved_path": "analytics.agg_plant_shift_monthly.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.analytics.agg_plant_shift_monthly",
+      "resolved_path": "manufacturing_catalog.analytics.agg_plant_shift_monthly",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "gold_agg_scrap_summary.csv",
+    "source_mappings": [
+      {
+        "object_name": "analytics.agg_scrap_summary.csv",
+        "resolved_path": "analytics.agg_scrap_summary.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.analytics.agg_scrap_summary",
+      "resolved_path": "manufacturing_catalog.analytics.agg_scrap_summary",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "silver_int_std_downtime.csv",
+    "source_mappings": [
+      {
+        "object_name": "curated.int_std_downtime.csv",
+        "resolved_path": "curated.int_std_downtime.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.curated.int_std_downtime",
+      "resolved_path": "manufacturing_catalog.curated.int_std_downtime",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "silver_int_std_machine.csv",
+    "source_mappings": [
+      {
+        "object_name": "curated.int_std_machine.csv",
+        "resolved_path": "curated.int_std_machine.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.curated.int_std_machine",
+      "resolved_path": "manufacturing_catalog.curated.int_std_machine",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "silver_int_std_operator.csv",
+    "source_mappings": [
+      {
+        "object_name": "curated.int_std_operator.csv",
+        "resolved_path": "curated.int_std_operator.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.curated.int_std_operator",
+      "resolved_path": "manufacturing_catalog.curated.int_std_operator",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "silver_int_std_production.csv",
+    "source_mappings": [
+      {
+        "object_name": "curated.int_std_production.csv",
+        "resolved_path": "curated.int_std_production.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.curated.int_std_production",
+      "resolved_path": "manufacturing_catalog.curated.int_std_production",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "silver_int_std_quality.csv",
+    "source_mappings": [
+      {
+        "object_name": "curated.int_std_quality.csv",
+        "resolved_path": "curated.int_std_quality.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.curated.int_std_quality",
+      "resolved_path": "manufacturing_catalog.curated.int_std_quality",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "silver_int_std_work_order.csv",
+    "source_mappings": [
+      {
+        "object_name": "curated.int_std_work_order.csv",
+        "resolved_path": "curated.int_std_work_order.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.curated.int_std_work_order",
+      "resolved_path": "manufacturing_catalog.curated.int_std_work_order",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "bronze_raw_machine_downtime.csv",
+    "source_mappings": [
+      {
+        "object_name": "raw.raw_machine_downtime.csv",
+        "resolved_path": "raw.raw_machine_downtime.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.raw.raw_machine_downtime",
+      "resolved_path": "manufacturing_catalog.raw.raw_machine_downtime",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "bronze_raw_machines.csv",
+    "source_mappings": [
+      {
+        "object_name": "raw.raw_machines.csv",
+        "resolved_path": "raw.raw_machines.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.raw.raw_machines",
+      "resolved_path": "manufacturing_catalog.raw.raw_machines",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "bronze_raw_operators.csv",
+    "source_mappings": [
+      {
+        "object_name": "raw.raw_operators.csv",
+        "resolved_path": "raw.raw_operators.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.raw.raw_operators",
+      "resolved_path": "manufacturing_catalog.raw.raw_operators",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "bronze_raw_plants.csv",
+    "source_mappings": [
+      {
+        "object_name": "raw.raw_plants.csv",
+        "resolved_path": "raw.raw_plants.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.raw.raw_plants",
+      "resolved_path": "manufacturing_catalog.raw.raw_plants",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "bronze_raw_production_runs.csv",
+    "source_mappings": [
+      {
+        "object_name": "raw.raw_production_runs.csv",
+        "resolved_path": "raw.raw_production_runs.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.raw.raw_production_runs",
+      "resolved_path": "manufacturing_catalog.raw.raw_production_runs",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "bronze_raw_quality_inspections.csv",
+    "source_mappings": [
+      {
+        "object_name": "raw.raw_quality_inspections.csv",
+        "resolved_path": "raw.raw_quality_inspections.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.raw.raw_quality_inspections",
+      "resolved_path": "manufacturing_catalog.raw.raw_quality_inspections",
+      "status": "exact"
+    }
+  },
+  {
+    "stage_id": "bronze_raw_work_orders.csv",
+    "source_mappings": [
+      {
+        "object_name": "raw.raw_work_orders.csv",
+        "resolved_path": "raw.raw_work_orders.csv",
+        "status": "exact"
+      }
+    ],
+    "target_mapping": {
+      "object_name": "manufacturing_catalog.raw.raw_work_orders",
+      "resolved_path": "manufacturing_catalog.raw.raw_work_orders",
+      "status": "exact"
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "stage_id": "gold_agg_downtime_pareto.csv",
+  "layer": "gold",
+  "parameters": {},
+  "source_objects": [
+    "analytics.agg_downtime_pareto.csv"
+  ],
+  "target_object": "manufacturing_catalog.analytics.agg_downtime_pareto",
+  "pipeline_type": "DLT",
+  "_note": "This stage is a generic candidate \u2014 it can be parameterised to handle multiple similar sources. Update the parameters dict and run with each source configuration."
+}
